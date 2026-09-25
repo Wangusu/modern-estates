@@ -1,0 +1,15 @@
+{
+  "name": "modern-estates-server",
+  "version": "1.0.0",
+  "description": "Modern Estates Consultancy Backend API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node seed.js"
+  },
+  "keywords": ["real-estate", "zanzibar", "express", "mongodb"],
+  "author": "Modern Estates",
+  "license": "ISC",
+  "type": "commonjs"
+}
